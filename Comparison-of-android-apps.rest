@@ -15,16 +15,17 @@ The good
 * There is a tutorial the first time you launch the app
 * Manages the "weight" of a person (someone with a child for instance)
 * System of icons to see really quickly who paid. Presentation the other way around for each bill. Easy to use and to read.
-* Stats on the categories etc.
 * Ability to add participants directly on the "add a bill" screen.
 * Possible to get the totals easily
 * Send a mail to friends easily
-* Possibility to have multiple payers
+* Possibility to have multiple payers (real use-case)
 
 The bad
 -------
 
 * Money selection: who cares ?
+* Categories (but can stand out of your way)
+* Weight of a person could complicate how people see the app (or not?)
 
 daily-money
 ===========
