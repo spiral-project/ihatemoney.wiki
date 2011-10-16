@@ -19,6 +19,7 @@ The good
 * Ability to add participants directly on the "add a bill" screen.
 * Possible to get the totals easily
 * Send a mail to friends easily
+* Possibility to have multiple payers
 
 The bad
 -------
