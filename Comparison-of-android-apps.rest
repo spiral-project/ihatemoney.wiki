@@ -1,0 +1,8 @@
+This page lists all the android applications that can be used to manage shared expenses. The goal is to keep the good ideas and to kick the wrong ones.
+
+Feel free to add your favorite app :)
+
+daily-money
+===========
+
+http://code.google.com/p/daily-money/
