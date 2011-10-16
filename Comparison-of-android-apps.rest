@@ -8,21 +8,20 @@ Feel free to add your favorite app :)
 daily-money
 ===========
 
+http://code.google.com/p/daily-money/
+
 The good
 --------
 
-  * On the bottom, a bar says me what I'm currently having as cash flow.
-  * Export / Import of CSV
-  * Different ways to see the expenses (monthly, weekly, daily)
+* On the bottom, a bar says me what I'm currently having as cash flow.
+* Export / Import of CSV
+* Different ways to see the expenses (monthly, weekly, daily)
 
 The Bad
 -------
 
-  * The design is kind of ugly. 
-  * We first arrive on a list of actions we can do, which aren't very explicit: "Add detail", "daily list", "weekly list", "monthly list", etc.
-  * This thing is talking about… books ? And I don't know what it's supposed to be
-  * Accessing to the different levels of views (monthly, weekly, daily) shouldn't be available directly with icons on the first menu. Using a different way could be useful.
+* The design is kind of ugly. 
+* We first arrive on a list of actions we can do, which aren't very explicit: "Add detail", "daily list", "weekly list", "monthly list", etc.
+* This thing is talking about… books ? And I don't know what it's supposed to be
+* Accessing to the different levels of views (monthly, weekly, daily) shouldn't be available directly with icons on the first menu. Using a different way could be useful.
 
-
-
-http://code.google.com/p/daily-money/
