@@ -5,6 +5,26 @@ This page lists all the android applications that can be used to manage shared e
 
 Feel free to add your favorite app :)
 
+Kidoikoiaki
+===========
+
+The good
+--------
+
+* The name is easy to remember
+* There is a tutorial the first time you launch the app
+* Manages the "weight" of a person (someone with a child for instance)
+* System of icons to see really quickly who paid. Presentation the other way around for each bill. Easy to use and to read.
+* Stats on the categories etc.
+* Ability to add participants directly on the "add a bill" screen.
+* Possible to get the totals easily
+* Send a mail to friends easily
+
+The bad
+-------
+
+* Money selection: who cares ?
+
 daily-money
 ===========
 
