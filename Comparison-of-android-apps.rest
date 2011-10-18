@@ -50,9 +50,21 @@ The Bad
 Comptes amis
 ============
 
-TODO
+http://www.android-software.fr/comptes-amis
 
 Piggy
 =====
 
-TODO
+http://piggy-android.blogspot.com/
+
+Bill Buddy
+==========
+
+http://www.android-software.fr/billbuddy
+
+Tricount
+========
+
+http://www.android-software.fr/tricount
+
+* Have the equivalent Web application and synchronizes with it
