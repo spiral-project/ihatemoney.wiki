@@ -47,3 +47,12 @@ The Bad
 * This thing is talking about… books ? And I don't know what it's supposed to be
 * Accessing to the different levels of views (monthly, weekly, daily) shouldn't be available directly with icons on the first menu. Using a different way could be useful.
 
+Comptes amis
+============
+
+TODO
+
+Piggy
+=====
+
+TODO
