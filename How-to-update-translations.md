@@ -4,8 +4,9 @@ Install pybabel
 
 Extract messages from the code :
 
-    pybabel extract -o budget/messages.pot -F budget/babel.cfg budget
-    pybabel update -i budget/messages.pot -d budget/translations/ -l fr
+    cd budget
+    pybabel extract -o messages.pot -F babel.cfg .
+    pybabel update -i messages.pot -d translations/ -l fr
 
 Edit messages.po to update translation.
 Finally, compile with pybabel :
